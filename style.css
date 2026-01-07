@@ -1,0 +1,241 @@
+/* Global Styles */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: black;
+  animation: backgroundFadeIn 1.5s ease-in-out;
+}
+
+/* Hero Section (Home Page) */
+.hero {
+  background-color: black;
+  background-image: url('https://5.imimg.com/data5/JS/DP/IQ/IOS-69757314/product-jpeg.png');
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  animation: backgroundFadeIn 2s ease-in-out;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.welcome {
+  font-size: 30px;
+  margin: 0;
+  animation: fadeInDown 1.2s ease-in-out;
+  letter-spacing: 1px;
+  color: #ffffffcc;
+}
+
+.brand-name {
+  font-size: 60px;
+  font-weight: 700;
+  margin: 10px 0 5px;
+  animation: zoomIn 1.5s ease-in-out;
+  color: #ffffff;
+}
+
+.tagline {
+  font-size: 28px;
+  margin: 10px 0 30px;
+  animation: fadeInUp 2s ease-in-out;
+  color: #ffc400;
+}
+
+.enter-btn {
+  padding: 15px 40px;
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+  background-color: #ff6600;
+  border-radius: 30px;
+  transition: background 0.3s ease;
+  animation: fadeIn 2.5s ease-in-out;
+}
+
+.enter-btn:hover {
+  background-color: #e85c00;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {opacity: 0; transform: translateY(-30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes zoomIn {
+  from {opacity: 0; transform: scale(0.7);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+@keyframes backgroundFadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Plans Page */
+.plans-header {
+  text-align: center;
+  margin: 40px 20px 20px;
+}
+
+.plans-header h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.plans-header input {
+  padding: 12px 20px;
+  width: 60%;
+  font-size: 16px;
+  border: 2px solid #ff6600;
+  border-radius: 30px;
+  outline: none;
+  max-width: 500px;
+  background-color: #000;
+  color: #fff;
+}
+
+.plans-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 30px;
+}
+
+.plan-card {
+  width: 300px;
+  background-color: #1a1a1a;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  overflow: hidden;
+  transition: transform 0.3s;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+}
+
+.plan-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.plan-card h2 {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.plan-card p {
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+.plan-card:hover {
+  transform: scale(1.05);
+}
+
+/* Plan Details Page */
+.plan-detail-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #1a1a1a;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  color: white;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #ff6600;
+  font-size: 18px;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.plan-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.detail-img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.plan-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.plan-info h1 {
+  margin-top: 0;
+  font-size: 32px;
+  color: #fff;
+}
+
+.plan-info p {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #ccc;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #ff6600;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #e85c00;
+}
+
+.plan-extra {
+  margin-top: 40px;
+}
+
+.plan-extra h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+hr {
+  margin: 40px 0;
+  border: none;
+  border-top: 2px solid #444;
+}
